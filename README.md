@@ -95,8 +95,7 @@
       <td align="center"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Iskarr&layout=compact&theme=vision-friendly-dark" alt="Top Langs" /></td>
     </tr>
     <tr>
-      <td align="center"><img src="https://github-stats-extended.vercel.app/api/streak-stats?username=Iskarr&theme=vision-friendly-dark" alt="GitHub Streak" /></td>
-      <td align="center"><img src="https://github-readme-stats.vercel.app/api/wakatime?username=Iskarr&theme=vision-friendly-dark&hide_border=true" alt="WakaTime Stats" /></td>
+      <td align="center" colspan="2"><img src="https://streak-stats.demolab.com/?user=Iskarr&theme=vision-friendly-dark" alt="GitHub Streak" /></td>
     </tr>
   </table>
 </div>
