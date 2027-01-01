@@ -40,7 +40,7 @@
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
 | **[QuestLite](https://questlite.netlify.app)** *(Live Demo)* | TypeScript, React, Web | Live deployed interactive web application |
-| **[Stay-n-go-airbnb](https://github.com/Iskarr/Stay-n-go-airbnb)** | Next.js, TypeScript, Express, PostgreSQL | Full-stack booking platform with JWT auth, Zod validation, and Vitest tests |
+| **[Nestro](https://github.com/Iskarr/nestro)** | Next.js, TypeScript, Express, PostgreSQL | Full-stack booking platform with JWT auth, Zod validation, and Vitest tests |
 | **[precinctos2](https://github.com/Iskarr/precinctos2)** | TypeScript, Express, Next.js, Vitest | Full-stack web application with typed REST API and supertest integration suite |
 | **[pulse-health](https://github.com/Iskarr/pulse-health)** | Next.js, TypeScript, Appwrite, Sentry | Healthcare scheduling app with Appwrite auth/backend and Sentry monitoring |
 | **[authapp](https://github.com/Iskarr/authapp)** | Node.js, Express, Auth0, JWT | Auth0 authentication, JWT verification, and scope-based authorization |
